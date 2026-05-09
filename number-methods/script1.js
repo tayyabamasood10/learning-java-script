@@ -52,3 +52,27 @@ let prize = "45.3";
 let num1 = Number(prize)
 let round =  Math.floor(num1)
 console.log(round);
+
+
+
+let n1 = 25;
+console.log(n.toString());  
+// "25"
+
+
+let n2 = 45.67;
+console.log(n.toExponential(2));
+// "4.57e+1"
+
+let n3 = 12.3456;
+console.log(n.toFixed(2));
+// "12.35"
+
+
+let n4 = 9.876;
+console.log(n.toPrecision(3));
+// "9.88"
+
+let n5 = 50;
+console.log(n.valueOf());
+// 50
